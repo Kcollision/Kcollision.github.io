@@ -1,464 +1,185 @@
 <!DOCTYPE html>
-<html lang="en-US">
-
+<html lang="en" data-lang="en" data-theme="light" data-title-en="Lixin Kou&#x27;s Homepage" data-title-zh="寇力心的主页">
 <head>
-	<meta name="generator" content="Hugo 0.152.2">
-  <meta http-equiv="X-Clacks-Overhead" content="GNU Terry Pratchett" />
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<link rel="shortcut icon" href="https://kcollision.github.io/images/favicon.png" />
-<title>Home | ᕕ ( ᐛ ) ᕗ collision&#39;s blog</title>
-<meta name="title" content="Home" />
-<meta name="description" content="Hugo &#43; Bear = :heart:" />
-<meta name="keywords" content="形式语言与自动机,离散数学,近世代数," />
-
-
-<meta property="og:url" content="https://kcollision.github.io/">
-  <meta property="og:site_name" content="ᕕ ( ᐛ ) ᕗ collision&#39;s blog">
-  <meta property="og:title" content="Home">
-  <meta property="og:description" content="Hi everyone, This is Kou Lixin’s blog, I was born in Sichuan in 2004, right now I’m a senior student at NUAA. I mainly share some technical (maybe) articles/life moments/… on this website, you can also find me here :D [github] [知乎] [bilibili] [豆瓣] [email]
-Education👨‍🎓 2021-2026 Nanjing University of Aeronautics and Astronautics (NUAA), B.S. in Software Engineering. 2026-2029(incoming) Institute of Information Engineering, Chinese Academy of Sciences (IIE CAS), M.S. in Computer Application Technology. Awards🥇 2024-2025 National Scholarships 🇨🇳. (so lucky :)">
-  <meta property="og:locale" content="en_US">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lixin Kou&#x27;s Homepage</title>
+  <meta name="description" content="Academic homepage of Lixin Kou, M.S. student at IIE, Chinese Academy of Sciences.">
+  <meta name="author" content="Lixin Kou">
+  <link rel="canonical" href="https://kcollision.github.io/">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
   <meta property="og:type" content="website">
-    <meta property="og:image" content="https://kcollision.github.io/images/share.png">
-
-
-
-
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://kcollision.github.io/images/share.png">
-  <meta name="twitter:title" content="Home">
-  <meta name="twitter:description" content="Hi everyone, This is Kou Lixin’s blog, I was born in Sichuan in 2004, right now I’m a senior student at NUAA. I mainly share some technical (maybe) articles/life moments/… on this website, you can also find me here :D [github] [知乎] [bilibili] [豆瓣] [email]
-Education👨‍🎓 2021-2026 Nanjing University of Aeronautics and Astronautics (NUAA), B.S. in Software Engineering. 2026-2029(incoming) Institute of Information Engineering, Chinese Academy of Sciences (IIE CAS), M.S. in Computer Application Technology. Awards🥇 2024-2025 National Scholarships 🇨🇳. (so lucky :)">
-
-
-
-
-  <meta itemprop="name" content="Home">
-  <meta itemprop="description" content="Hi everyone, This is Kou Lixin’s blog, I was born in Sichuan in 2004, right now I’m a senior student at NUAA. I mainly share some technical (maybe) articles/life moments/… on this website, you can also find me here :D [github] [知乎] [bilibili] [豆瓣] [email]
-Education👨‍🎓 2021-2026 Nanjing University of Aeronautics and Astronautics (NUAA), B.S. in Software Engineering. 2026-2029(incoming) Institute of Information Engineering, Chinese Academy of Sciences (IIE CAS), M.S. in Computer Application Technology. Awards🥇 2024-2025 National Scholarships 🇨🇳. (so lucky :)">
-  <meta itemprop="datePublished" content="2024-06-17T00:00:00+00:00">
-  <meta itemprop="dateModified" content="2024-06-17T00:00:00+00:00">
-  <meta itemprop="wordCount" content="82">
-  <meta itemprop="image" content="https://kcollision.github.io/images/share.png">
-<meta name="referrer" content="no-referrer-when-downgrade" />
-
-  <link rel="alternate" type="application/rss+xml" href="https://kcollision.github.io/index.xml" title="ᕕ ( ᐛ ) ᕗ collision's blog" />
-  <style>
-  :root {
-    --width: 720px;
-    --font-main: "LXGW WenKai", "霞鹜文楷", "Noto Sans SC", "Microsoft YaHei", sans-serif;
-    --font-secondary: "LXGW WenKai", "霞鹜文楷", "Noto Sans SC", "Microsoft YaHei", sans-serif;
-    --font-scale: 1.125em;
-    --background-color: #fff;
-    --heading-color: #222;
-    --text-color: #444;
-    --link-color: #3273dc;
-    --visited-color: #8b6fcb;
-    --blockquote-color: #222;
-  }
-
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --background-color: #01242e;
-      --heading-color: #eee;
-      --text-color: #ddd;
-      --link-color: #8cc2dd;
-      --visited-color: #8b6fcb;
-      --blockquote-color: #ccc;
-    }
-  }
-
-  body {
-    font-family: var(--font-secondary);
-    font-size: var(--font-scale);
-    margin: auto;
-    padding: 20px;
-    max-width: var(--width);
-    text-align: left;
-    background-color: var(--background-color);
-    word-wrap: break-word;
-    overflow-wrap: break-word;
-    line-height: 1.5;
-    color: var(--text-color);
-  }
-
-  h1,
-  h2,
-  h3,
-  h4,
-  h5,
-  h6 {
-    font-family: var(--font-main);
-    color: var(--heading-color);
-  }
-
-  a {
-    color: var(--link-color);
-    cursor: pointer;
-    text-decoration: none;
-  }
-
-  a:hover {
-    text-decoration: underline;
-  }
-
-  nav a {
-    margin-right: 8px;
-  }
-
-  strong,
-  b {
-    color: var(--heading-color);
-  }
-
-  button {
-    margin: 0;
-    cursor: pointer;
-  }
-
-  time {
-    font-family: monospace;
-    font-style: normal;
-    font-size: 15px;
-  }
-
-  main {
-    line-height: 1.6;
-  }
-
-  table {
-    width: 100%;
-  }
-
-  hr {
-    border: 0;
-    border-top: 1px dashed;
-  }
-
-  img {
-    max-width: 100%;
-  }
-
-  code {
-    font-family: monospace;
-    padding: 2px;
-    border-radius: 3px;
-  }
-
-  footer {
-    padding: 25px 0;
-    text-align: center;
-  }
-
-  .title:hover {
-    text-decoration: none;
-  }
-
-  .title h1 {
-    font-size: 1.5em;
-  }
-
-  .inline {
-    width: auto !important;
-  }
-
-  .highlight,
-  .code {
-    border-radius: 3px;
-    margin-block-start: 1em;
-    margin-block-end: 1em;
-    overflow-x: auto;
-  }
-
-   
-  ul.blog-posts {
-    list-style-type: none;
-    padding: unset;
-  }
-
-  ul.blog-posts li {
-    display: flex;
-  }
-
-  ul.blog-posts li span {
-    flex: 0 0 130px;
-  }
-
-  ul.blog-posts li a:visited {
-    color: var(--visited-color);
-  }
-
-   
-  blockquote {
-    border-left: 3px solid #999;
-    color: var(--blockquote-color);
-    padding-left: 0;
-    margin-left: 0;
-    font-style: italic;
-  }
-  .quote-green  { 
-    border-left-color: #38a169;
-    background: #f0fff4;
-    color: #22543d;
-    margin: 18px 0;
-    padding: 5px;
-  }
-  .quote-blue   { 
-    border-left-color: #3182ce;
-    background: #ebf8ff;
-    color: #1a365d;
-    margin: 18px 0;
-    padding: 5px;
-  }
-  .quote-yellow { 
-    border-left-color: #d69e2e;
-    background: #fffbeb;
-    color: #744210;
-    margin: 18px 0;
-    padding: 5px;
-  }
-   
-  .photo-grid,
-  #photos-grid {
-    column-count: 3;            
-    column-gap: 16px;
-  }
-
-  @media (max-width: 900px) {
-    .photo-grid,
-    #photos-grid {
-      column-count: 2;
-    }
-  }
-  @media (max-width: 560px) {
-    .photo-grid,
-    #photos-grid {
-      column-count: 1;
-    }
-  }
-
-  #photos-grid a {
-    display: inline-block;      
-    width: 100%;
-    margin: 0 0 16px;
-    break-inside: avoid;        
-    border-radius: 10px;
-    background: #f7f7f7;
-    text-decoration: none;
-    color: inherit;
-  }
-
-  .photo-thumb {
-    width: 100%;
-    aspect-ratio: auto;
-    background: #000;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .photo-thumb img {
-    width: 100%;
-    height: auto;
-    object-fit: contain;       
-    display: block;
-  }
-
-  #photos-grid span {
-    padding: 8px 10px 12px;
-    text-align: center;
-    font-size: 0.9em;
-    color: var(--text-color);
-  }
-
-   
-  .now-summary {
-    margin: 22px 0;
-    padding: 18px 20px;
-    border-radius: 12px;
-    border: 1px solid #f2e6f2;
-    background: #fdf8ff;
-  }
-
-  .now-summary p {
-    margin: 0;
-  }
-
-  .now-stack {
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
-    margin-bottom: 28px;
-  }
-
-  .now-card {
-    border: 1px solid #f0dff0;
-    border-radius: 12px;
-    background: #fff;
-    box-shadow: 0 6px 16px rgba(201, 162, 201, 0.25);
-  }
-
-  .now-card__header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    padding: 8px 16px;
-    background: #caa2c9;
-    border-radius: 10px 10px 0 0;
-    font-size: 0.95em;
-    text-transform: lowercase;
-    letter-spacing: 0.02em;
-    color: #fff;
-    font-weight: 600;
-  }
-
-  .now-card__cue {
-    font-weight: 700;
-    margin-right: 6px;
-  }
-
-  .now-card__title {
-    flex: 1;
-  }
-
-  .now-card__dots {
-    display: inline-flex;
-    gap: 4px;
-  }
-
-  .now-card__dots span {
-    display: inline-block;
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    background: rgba(255, 255, 255, 0.85);
-  }
-
-  .now-card__body {
-    padding: 20px 24px 24px;
-  }
-
-  .now-card__body p {
-    margin: 0;
-  }
-
-  .now-card__body ul {
-    margin: 0;
-    padding-left: 20px;
-  }
-
-  .now-card__body li + li {
-    margin-top: 6px;
-  }
-
-  .now-note {
-    font-size: 0.9em;
-    color: #7c6d7c;
-  }
-
-  @media (prefers-color-scheme: dark) {
-    .now-summary {
-      border-color: rgba(255, 255, 255, 0.15);
-      background: rgba(255, 255, 255, 0.06);
-    }
-
-    .now-card {
-      border-color: rgba(255, 255, 255, 0.15);
-      background: rgba(1, 36, 46, 0.7);
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
-    }
-
-    .now-card__header {
-      background: rgb(139, 202, 147);
-    }
-
-    .now-note {
-      color: rgba(255, 255, 255, 0.7);
-    }
-  }
-</style>
-
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont/style.css">
-
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe@5/dist/photoswipe.css">
-
-<script>
-  window.MathJax = {
-    tex: {
-      inlineMath: [ ['$', '$'], ['\\(', '\\)'] ],
-      displayMath: [ ['$$', '$$'], ['\\[', '\\]'] ],
-      processEscapes: true
-    },
-    options: {
-      skipHtmlTags: { '[-]': ['script','noscript','style','textarea','pre','code'] }
-    }
-  };
-</script>
-<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js"></script></head>
-
+  <meta property="og:url" content="https://kcollision.github.io/">
+  <meta property="og:title" content="Lixin Kou&#x27;s Homepage">
+  <meta property="og:description" content="Academic homepage of Lixin Kou, M.S. student at IIE, Chinese Academy of Sciences.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lixin Kou&#x27;s Homepage">
+  <meta name="twitter:description" content="Academic homepage of Lixin Kou, M.S. student at IIE, Chinese Academy of Sciences.">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var params = new URLSearchParams(window.location.search);
+      var qLang = params.get("lang");
+      var savedLang = null;
+      try { savedLang = localStorage.getItem("homepage_lang"); } catch (e) {}
+      var lang = (qLang === "zh" || qLang === "en") ? qLang : (savedLang || "en");
+      root.dataset.lang = lang === "zh" ? "zh" : "en";
+      root.lang = root.dataset.lang === "zh" ? "zh-CN" : "en";
+      var savedTheme = null;
+      try { savedTheme = localStorage.getItem("homepage_theme"); } catch (e) {}
+      var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = savedTheme || (prefersDark ? "dark" : "light");
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Lixin Kou", "alternateName": ["寇力心", "Kcollision"], "url": "https://kcollision.github.io/", "jobTitle": "M.S. Student in Computer Application Technology", "affiliation": {"@type": "Organization", "name": "Institute of Information Engineering, Chinese Academy of Sciences (IIE, CAS)"}, "sameAs": ["https://github.com/Kcollision", "https://www.zhihu.com/people/revenant-69"]}</script>
+</head>
 <body>
-  <header><a href="/" class="title">
-  <h2>ᕕ ( ᐛ ) ᕗ collision&#39;s blog</h2>
-</a>
-<nav>
-<a href="/">Home</a>
-
-<a href="/photos/">Photos</a>
-
-<a href="/now/">Now</a>
-
-<a href="/blog/">Blog</a>
-
-</nav>
-</header>
-  <main>
-<p>Hi everyone, This is Kou Lixin&rsquo;s blog, I was born in <a href="https://zh.wikipedia.org/wiki/%E5%9B%9B%E5%B7%9D%E7%9C%81">Sichuan</a> in 2004, right now I&rsquo;m a senior student at <a href="https://nuaa.edu.cn/">NUAA</a>. I mainly share some technical (maybe) articles/life moments/&hellip; on this website, you can also find me here :D <a href="https://github.com/Kcollision">[github]</a> <a href="https://www.zhihu.com/people/revenant-69">[知乎]</a> <a href="https://space.bilibili.com/381960008">[bilibili]</a> <a href="https://www.douban.com/people/208738021/?_i=6234865ZA2KF0s">[豆瓣]</a> <a href="mailto:980937681@qq.com">[email]</a></p>
-<hr>
-<h2 id="education">Education👨‍🎓</h2>
-<ul>
-<li><strong>2021-2026</strong> Nanjing University of Aeronautics and Astronautics (NUAA), B.S. in Software Engineering.</li>
-<li><strong>2026-2029(incoming)</strong> Institute of Information Engineering, Chinese Academy of Sciences (IIE CAS), M.S. in Computer Application Technology.</li>
-</ul>
-<hr>
-<h2 id="awards">Awards🥇</h2>
-<ul>
-<li><strong>2024-2025</strong> National Scholarships 🇨🇳. (so lucky :)</li>
-</ul>
-
-
-  </main>
-  <footer>Made with <a href="https://github.com/janraasch/hugo-bearblog/">Hugo ʕ•ᴥ•ʔ Bear</a>
-</footer>
-
   
-<script type="module">
-  const gallery = document.querySelector('#photos-grid');
-  if (gallery) {
-    const promises = [...gallery.querySelectorAll('a[data-auto-size] img')].map(img => {
-      if (img.complete) return Promise.resolve(img);
-      return new Promise(resolve => img.addEventListener('load', () => resolve(img)));
-    });
-
-    Promise.all(promises).then(() => {
-      gallery.querySelectorAll('a[data-auto-size]').forEach(link => {
-        const img = link.querySelector('img');
-        link.dataset.pswpWidth = img.naturalWidth;
-        link.dataset.pswpHeight = img.naturalHeight;
-      });
-
-      import('https://cdn.jsdelivr.net/npm/photoswipe@5/dist/photoswipe-lightbox.esm.min.js')
-        .then(({ default: PhotoSwipeLightbox }) => {
-          new PhotoSwipeLightbox({
-            gallery,
-            children: 'a',
-            pswpModule: () => import('https://cdn.jsdelivr.net/npm/photoswipe@5/dist/photoswipe.esm.min.js')
-          }).init();
-        });
-    });
-  }
-</script>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#about"><span class="i18n-en">Lixin Kou</span><span class="i18n-zh">寇力心</span></a>
+      <div class="nav-right" id="nav-right">
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#about"><span class="i18n-en">About</span><span class="i18n-zh">简介</span></a><a href="#publications"><span class="i18n-en">Publications</span><span class="i18n-zh">论文</span></a><a href="#projects"><span class="i18n-en">Projects</span><span class="i18n-zh">项目</span></a><a href="#education"><span class="i18n-en">Education</span><span class="i18n-zh">教育</span></a><a href="#honors"><span class="i18n-en">Honors</span><span class="i18n-zh">荣誉</span></a><a href="#notion"><span class="i18n-en">Notion</span><span class="i18n-zh">Notion</span></a>
+          
+        </nav>
+      </div>
+      <div class="nav-controls">
+        <button id="lang-toggle" class="control-btn" type="button" aria-label="Switch language">中文</button>
+        <button id="theme-toggle" class="control-btn icon-only" type="button" aria-label="Toggle dark mode">
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+        </button>
+        <button id="menu-toggle" class="control-btn icon-only menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-right">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    
+    <section id="about" class="hero">
+      <div class="hero-main">
+        <div class="hero-name-row">
+          <h1 class="hero-name"><span class="i18n-en">Lixin Kou</span><span class="i18n-zh">寇力心</span></h1>
+          <span class="hero-name-alt"><span class="i18n-en">寇力心</span><span class="i18n-zh">Lixin Kou</span></span>
+        </div>
+        <p class="hero-subtitle">
+          <span class="i18n-en">M.S. Student in Computer Application Technology</span><span class="i18n-zh">计算机应用技术 硕士研究生</span><span class="sep">·</span><a href="http://www.iie.ac.cn/" target="_blank" rel="noopener"><span class="i18n-en">Institute of Information Engineering, Chinese Academy of Sciences (IIE, CAS)</span><span class="i18n-zh">中国科学院信息工程研究所（IIE, CAS）</span></a>
+        </p>
+        <div class="hero-bio">
+          <p><span class="i18n-en">Hi! I am Lixin Kou , currently an M.S. student in Computer Application Technology at the <a href="http://www.iie.ac.cn/" target="_blank" rel="noopener">Institute of Information Engineering, Chinese Academy of Sciences (IIE, CAS)</a>. Previously, I received my B.S. in Software Engineering from <a href="https://www.nuaa.edu.cn/" target="_blank" rel="noopener">Nanjing University of Aeronautics and Astronautics (NUAA)</a> in 2026.</span><span class="i18n-zh">你好！我是寇力心，目前是<a href="http://www.iie.ac.cn/" target="_blank" rel="noopener">中国科学院信息工程研究所（IIE, CAS）</a>计算机应用技术专业硕士研究生。此前于 2026 年在<a href="https://www.nuaa.edu.cn/" target="_blank" rel="noopener">南京航空航天大学（NUAA）</a>获得软件工程学士学位。</span></p><p><span class="i18n-en">I am broadly interested in machine learning systems, AI safety &amp; mechanistic interpretability, and trustworthy computing. Outside of research, I keep my technical notes, reading logs, and life moments on Notion.</span><span class="i18n-zh">我目前关注机器学习系统、AI 安全与可解释性以及可信计算等方向。科研之外，我习惯在 Notion 上记录技术笔记、阅读心得与生活片段。</span></p>
+        </div>
+        
+        <div class="interests-row">
+          <span class="interests-label"><span class="i18n-en">Research Interests:</span><span class="i18n-zh">研究兴趣：</span></span>
+          <span class="interest-pill"><span class="i18n-en">Machine Learning</span><span class="i18n-zh">机器学习</span></span><span class="interest-pill"><span class="i18n-en">Mechanistic Interpretability</span><span class="i18n-zh">机制可解释性</span></span><span class="interest-pill"><span class="i18n-en">AI Security &amp; Safety</span><span class="i18n-zh">人工智能安全</span></span><span class="interest-pill"><span class="i18n-en">Computer Systems</span><span class="i18n-zh">计算机系统</span></span>
+        </div>
+        <div class="social-links">
+          <a class="social-pill primary" href="mailto:koulixin@iie.ac.cn" data-copy-email="koulixin@iie.ac.cn" title="koulixin@iie.ac.cn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span class="i18n-en">Email</span><span class="i18n-zh">邮箱</span></a><a class="social-pill primary" href="https://github.com/Kcollision" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.1-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.06 11.06 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.42.36.79 1.06.79 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span class="i18n-en">GitHub</span><span class="i18n-zh">GitHub</span></a><a class="social-pill" href="https://www.zhihu.com/people/revenant-69" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 8h6M12 8v8M9 16h6"/></svg><span class="i18n-en">Zhihu</span><span class="i18n-zh">知乎</span></a>
+        </div>
+      </div>
+      <div class="hero-avatar-col">
+        <div class="avatar-frame">
+          <img src="assets/avatar.jpg" alt="Lixin Kou" width="176" height="176" loading="eager">
+        </div>
+        <div class="avatar-meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span><span class="i18n-en">Beijing, China</span><span class="i18n-zh">中国 · 北京</span></span></div>
+      </div>
+    </section>
+    
+    
+    <section id="publications" class="section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="i18n-en">Publications</span><span class="i18n-zh">发表论文</span></h2>
+      </div>
+      <div class="empty-state"><span class="i18n-en">Research manuscripts and preprints are currently in progress — stay tuned.</span><span class="i18n-zh">相关研究论文正在推进与撰写中，敬请期待。</span></div>
+    </section>
+    
+    <section id="projects" class="section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="i18n-en">Selected Projects</span><span class="i18n-zh">精选项目</span></h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-top">
+            <h3 class="project-title"><span class="i18n-en">ARENA 3.0 Mechanistic Interpretability Practice</span><span class="i18n-zh">ARENA 3.0 机制可解释性与深度学习实践</span></h3>
+            <span class="project-period">2025 – 2026</span>
+          </div>
+          <p class="project-desc"><span class="i18n-en">Hands-on implementations covering Transformer internals, mechanistic interpretability circuits, and reinforcement learning fundamentals.</span><span class="i18n-zh">系统完成 Transformer 底层原理、机制可解释性（Mechanistic Interpretability）电路分析与强化学习核心实验。</span></p>
+          <div class="project-footer">
+            <div class="tag-list"><span class="tag">PyTorch</span><span class="tag">Transformers</span><span class="tag">Interpretability</span></div>
+            <div class="project-links"><a href="https://github.com/callummcdougall/ARENA_3.0" target="_blank" rel="noopener"><span class="i18n-en">Curriculum</span><span class="i18n-zh">课程主页</span> ↗</a></div>
+          </div>
+        </article></div>
+    </section>
+    
+    <section id="education" class="section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="i18n-en">Education</span><span class="i18n-zh">教育经历</span></h2>
+      </div>
+      <div class="timeline-list">
+        <div class="timeline-item">
+          <div class="timeline-period"><span class="i18n-en">2026.09 – 2029.06 (Expected)</span><span class="i18n-zh">2026.09 – 2029.06（预计）</span></div>
+          <div class="timeline-main">
+            <div class="timeline-title"><a href="http://www.iie.ac.cn/" target="_blank" rel="noopener"><span class="i18n-en">Institute of Information Engineering, Chinese Academy of Sciences (IIE, CAS)</span><span class="i18n-zh">中国科学院信息工程研究所（IIE, CAS）</span></a></div>
+            <div class="timeline-sub"><span class="i18n-en">M.S. in Computer Application Technology</span><span class="i18n-zh">计算机应用技术 · 硕士研究生</span> · <span class="i18n-en">Beijing, China</span><span class="i18n-zh">北京</span></div>
+            
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-period"><span class="i18n-en">2021.09 – 2026.06</span><span class="i18n-zh">2021.09 – 2026.06</span></div>
+          <div class="timeline-main">
+            <div class="timeline-title"><a href="https://www.nuaa.edu.cn/" target="_blank" rel="noopener"><span class="i18n-en">Nanjing University of Aeronautics and Astronautics (NUAA)</span><span class="i18n-zh">南京航空航天大学（NUAA）</span></a></div>
+            <div class="timeline-sub"><span class="i18n-en">B.S. in Software Engineering</span><span class="i18n-zh">软件工程 · 工学学士</span> · <span class="i18n-en">Nanjing, China</span><span class="i18n-zh">南京</span></div>
+            
+          </div>
+        </div></div>
+    </section>
+    
+    <section id="honors" class="section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="i18n-en">Honors &amp; Awards</span><span class="i18n-zh">荣誉与奖项</span></h2>
+      </div>
+      <ul class="honor-list"><li class="honor-item"><span class="timeline-period">2024 – 2025</span><div><strong><span class="i18n-en">National Scholarship, Ministry of Education of China</span><span class="i18n-zh">国家奖学金（中华人民共和国教育部）</span></strong><span class="honor-note">(<span class="i18n-en">Top ~0.2% nationwide</span><span class="i18n-zh">国家级最高本科生奖学金</span>)</span></div></li></ul>
+    </section>
+    
+    <section id="notion" class="section notion-section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="i18n-en">Writing &amp; Life on Notion</span><span class="i18n-zh">笔记与生活 · Notion</span></h2>
+        <span class="section-subtitle"><span class="i18n-en">Hosted externally on Notion</span><span class="i18n-zh">托管于公开 Notion 页面</span></span>
+      </div>
+      <div class="notion-grid">
+            <div class="notion-card pending">
+              <div class="notion-card-head">
+                <span class="notion-card-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg><span class="i18n-en">Notes &amp; Blog</span><span class="i18n-zh">技术笔记与博客</span></span>
+              </div>
+              <p class="notion-card-desc"><span class="i18n-en">Study notes, paper reading logs, and technical essays hosted on Notion.</span><span class="i18n-zh">托管在 Notion 上的课程整理、论文精读与技术随笔。</span></p>
+              <span class="notion-badge"><span class="i18n-en">Notion link coming soon</span><span class="i18n-zh">待绑定 Notion 公开链接</span></span>
+            </div>
+            <div class="notion-card pending">
+              <div class="notion-card-head">
+                <span class="notion-card-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"/><circle cx="12" cy="13" r="3.5"/></svg><span class="i18n-en">Photos &amp; Travel</span><span class="i18n-zh">相册与游记</span></span>
+              </div>
+              <p class="notion-card-desc"><span class="i18n-en">Visual snapshots from travels, campuses, and everyday moments.</span><span class="i18n-zh">记录旅途风景、校园与日常光影。</span></p>
+              <span class="notion-badge"><span class="i18n-en">Notion link coming soon</span><span class="i18n-zh">待绑定 Notion 公开链接</span></span>
+            </div>
+            <div class="notion-card pending">
+              <div class="notion-card-head">
+                <span class="notion-card-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg><span class="i18n-en">Now &amp; Reading</span><span class="i18n-zh">近期动态</span></span>
+              </div>
+              <p class="notion-card-desc"><span class="i18n-en">What I am currently learning, reading, watching, and working toward.</span><span class="i18n-zh">最近在学的东西、在看的书影以及长期目标。</span></p>
+              <span class="notion-badge"><span class="i18n-en">Notion link coming soon</span><span class="i18n-zh">待绑定 Notion 公开链接</span></span>
+            </div></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 <span class="i18n-en">Lixin Kou</span><span class="i18n-zh">寇力心</span></span>
+      <span><span class="i18n-en">Last updated: December 2026</span><span class="i18n-zh">最后更新：2026 年 12 月</span></span>
+    </div>
+  </footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="assets/main.js" defer></script>
 </body>
-
 </html>
